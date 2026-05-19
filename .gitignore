@@ -1,0 +1,9 @@
+# 忽略所有 .log 结尾的文件
+*.log
+
+# 忽略整个 node_modules 文件夹
+node_modules/
+.ssh/
+
+# 忽略具体的某一个本地配置文件
+prd.md

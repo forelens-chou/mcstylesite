@@ -1,0 +1,64 @@
+<%- include('partials/header') %>
+
+    <section class="page-header bg-dark">
+        <div class="container">
+            <h1 class="page-title">Contact Us</h1>
+            <p class="page-subtitle">Partner with forelens to solve your most complex challenges.</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p>Our team of cross-disciplinary experts (IT + Management) is ready to help you drive your enterprise
+                    forward.</p>
+
+                <div class="info-block mt-4">
+                    <h3>Global Headquarters</h3>
+                    <p>123 Innovation Drive, Tech District<br>Shanghai, China 200000</p>
+                </div>
+                <div class="info-block">
+                    <h3>Inquiries</h3>
+                    <p>Email: contact@forelens.bond<br>Phone: +86 (21) 5555-5678</p>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <form class="contact-form" action="#" method="POST"
+                    onsubmit="event.preventDefault(); alert('Form submitted successfully! (Mock Demo)');">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Jane Doe">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Business Email</label>
+                        <input type="email" id="email" name="email" required placeholder="jane@company.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="interest">Area of Interest</label>
+                        <select id="interest" name="interest" required>
+                            <option value="" disabled selected>Select an option</option>
+                            <option value="it_strategy">IT Strategy & Org</option>
+                            <option value="ai">AI & Analytics</option>
+                            <option value="cloud">Cloud Architecture</option>
+                            <option value="security">Cybersecurity</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required
+                            placeholder="How can we help?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <%- include('partials/footer') %>
